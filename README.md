@@ -184,6 +184,21 @@ This project was developed for learning, practice, portfolio building, and front
   <br>
 </details>
 
+<details>
+  <summary><strong>6. AutoDoc Insight: AUTOSAR HLD Analyzer (AI & ML Project) </strong></summary>
+  <br>
+  <p>Developed an AI-powered application to analyze AUTOSAR High-Level Design (HLD) PDFs and retrieve relevant automotive architecture information.
+Implemented a Retrieval-Augmented Generation (RAG) pipeline using Sentence Transformers and FAISS for semantic search and context-aware question answering.
+Designed an automotive engineering review checklist covering ECU allocation, software components, interfaces, diagnostics, and requirements traceability.
+Enabled CSV export of engineering review checklists and Markdown report generation to support automotive architecture documentation reviews.</p>
+  <strong>&nbsp;&nbsp;&nbsp;↳ Technologies:</strong> Python, Streamlit, FAISS, RAG, Streamlit
+  <br><br>
+  <a href="https://github.com/Vedant-Kengale/AUTOSAR-HLD-AI-Assistant" target="_blank">
+    <img src="https://img.shields.io/badge/View%20Code%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/>
+  </a>
+  <br>
+</details>
+
 <hr/>
 
 <h2 align="left">🏆 Achievements</h2>
