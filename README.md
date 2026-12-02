@@ -11,7 +11,7 @@
 <h1 align="left">Hey 👋 I am Vedant Kengale</h1>
 
 <p align="left">
-I'm an Information Technology student at <b>PCCOE </b><b>|</b> passionate about <b>Full-Stack Development</b> Backend-focused Information Technology student at <b>PCCOE</b>.
+I'm Final Year Information Technology student at <b>PCCOE </b><b>|</b> passionate about <b>Full-Stack Development</b> Backend-focused Information Technology student at <b>PCCOE</b>.
 </p>
 
 <hr/>
