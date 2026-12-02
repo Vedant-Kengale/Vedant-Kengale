@@ -184,6 +184,8 @@ This project was developed for learning, practice, portfolio building, and front
   <br>
 </details>
 
+<br>
+
 <details>
   <summary><strong>6. AutoDoc Insight: AUTOSAR HLD Analyzer (AI & ML Project) </strong></summary>
   <br>
