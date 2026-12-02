@@ -209,6 +209,8 @@ Enabled CSV export of engineering review checklists and Markdown report generati
 🏆 <b>Achieved 3⭐ in Problem Solving on HackerRank (200+ problems solved).<br>
 🏆 <b>Certified in C++ Programming by HackerRank.<br>
 🏆 Participated in <b>Smart India Hackathon 2025 with Team – AgroOptimizer with an AI-powered Farming Assistant.
+🏆 <b> Programming Foundations & DSA (VowTech, 2023) — Comprehensive training in C, C++, Python, Java, and Data Structures & Algorithms.
+🏆 <b> Web Development — Covered modern frontend development using React.js, JavaScript, and HTML5.
 </p>
 
 ---
